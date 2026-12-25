@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f6f7f9; color: #1d2330; }
+.layout { max-width: 1000px; margin: 0 auto; padding: 16px; }
+.nav { display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #dde1e7; margin-bottom: 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+.card { background: #fff; border: 1px solid #dde1e7; border-radius: 8px; padding: 12px; }
+.price { font-weight: 600; }
+.muted { color: #6b7280; }
+.row { display: flex; gap: 8px; align-items: center; margin: 8px 0; }
+input, button { padding: 6px; font: inherit; }
